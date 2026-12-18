@@ -60,26 +60,6 @@
     "description": "• DoorCooling+™ технологиясы – азык-түлүктөрдү жакшы абалда сактоо үчүн камеранын ичин тез жана текши муздатуу.<br>• Hygiene Fresh™ – бактерияларды жана жагымсыз жыттарды жок кылган көп баскычтуу чыпкалоо тутуму, муздаткычтын ичин таза аба менен камсыздайт.<br>• Multi Airflow тутуму – бардык деңгээлде температураны бир абалда кармап туруу үчүн муздак абаны текши бөлүштүрүү.<br>• Жалпак эшиктүү кемчиликсиз дизайн – ар кандай интерьерге куп жарашып калган заманбап минимализм.<br>• Акылдуу инвертордук компрессор – ишенимдүү иштөө, энергияны үнөмдөө жана узак кызмат мөөнөтү."
   },
   {
-    "model": "GC-B509SMSM",
-    "title": "Муздаткыч GC-B509SMSM LG DoorCooling+™, 384 л",
-    "images": [
-      "https://raw.githubusercontent.com/timfesc/kg-images-website/main/ref/bottom-freezer/GC-B509SMSM/1.png",
-      "https://raw.githubusercontent.com/timfesc/kg-images-website/main/ref/bottom-freezer/GC-B509SMSM/2.png",
-      "https://raw.githubusercontent.com/timfesc/kg-images-website/main/ref/bottom-freezer/GC-B509SMSM/3.png"
-    ],
-    "description": "• DoorCooling⁺ – Эшикке орнотулган текчелери менен бирге бардык мейкиндикти тез жана текши муздатуу.<br>• Total No Frost – Кол менен эриткенди унутуңуз: технология муздун пайда болушун алдын алат.<br>• Чоңойтулган көлөм – Жакшы көргөн азыктарды сактоо үчүн көбүрөөк орун.<br>• Жылчыксыз – Кошумча орун талап кылбайт, тар жерлерге да ыңгайлуу орнотуу.<br>• Бүктөлмө текче – Кең мейкиндикти ийкемдүү уюштуруу: чоң идиштерди сактоо үчүн текче эки бүктөлүп жыйналат."
-  },
-  {
-    "model": "GC-B509SESM",
-    "title": "Муздаткыч GC-B509SESM LG DoorCooling+™, 384 л",
-    "images": [
-      "https://raw.githubusercontent.com/timfesc/kg-images-website/main/ref/bottom-freezer/GC-B509SESM/1.png",
-      "https://raw.githubusercontent.com/timfesc/kg-images-website/main/ref/bottom-freezer/GC-B509SESM/2.png",
-      "https://raw.githubusercontent.com/timfesc/kg-images-website/main/ref/bottom-freezer/GC-B509SESM/3.png"
-    ],
-    "description": "• DoorCooling⁺ – Эшикке орнотулган текчелери менен бирге бардык мейкиндикти тез жана текши муздатуу.<br>• Total No Frost – Кол менен эриткенди унутуңуз: технология муздун пайда болушун алдын алат.<br>• Чоңойтулган көлөм – Жакшы көргөн азыктарды сактоо үчүн көбүрөөк орун.<br>• Жылчыксыз – Кошумча орун талап кылбайт, тар жерлерге да ыңгайлуу орнотуу.<br>• Бүктөлмө текче – Кең мейкиндикти ийкемдүү уюштуруу: чоң идиштерди сактоо үчүн текче эки бүктөлүп жыйналат."
-  },
-  {
     "model": "GC-B509MLWM",
     "title": "Муздаткыч GC-B509MLWM LG DoorCooling+™, 384 л",
     "images": [
@@ -116,16 +96,6 @@
       "https://raw.githubusercontent.com/timfesc/kg-images-website/main/ref/bottom-freezer/GC-B459FNPW/1.png",
       "https://raw.githubusercontent.com/timfesc/kg-images-website/main/ref/bottom-freezer/GC-B459FNPW/2.png",
       "https://raw.githubusercontent.com/timfesc/kg-images-website/main/ref/bottom-freezer/GC-B459FNPW/3.png"
-    ],
-    "description": "• DoorCooling+™ — эшикке орнотулган текчелери менен бирге бүтүндөй мейкиндикти текши муздатуу.<br>• Hygiene Fresh™ — көп баскычтуу аба чыпкалоо технологиясы, бактерияларды жана жагымсыз жыттарды жок кылып, абдан сонун тазалыкты камсыздайт.<br>• Multi Airflow — көп агымдуу муздатуу тутуму: температураны туруктуу кармап, азык-түлүктөрдү жакшы абалда сактайт.<br>• Жалпак эшиктүү кемчиликсиз дизайн — ар кандай интерьерге куп жарашып калган заманбап минимализм.<br>• Акылдуу инвертордук компрессор — ишенимдүү иштөө, энергияны үнөмдөө жана узак убакыт бою бышыктык."
-  },
-  {
-    "model": "GC-B459FEPW",
-    "title": "Муздаткыч GC-B459FEPW LG DoorCooling+™, 344 л",
-    "images": [
-      "https://raw.githubusercontent.com/timfesc/kg-images-website/main/ref/bottom-freezer/GC-B459FEPW/1.png",
-      "https://raw.githubusercontent.com/timfesc/kg-images-website/main/ref/bottom-freezer/GC-B459FEPW/2.png",
-      "https://raw.githubusercontent.com/timfesc/kg-images-website/main/ref/bottom-freezer/GC-B459FEPW/3.png"
     ],
     "description": "• DoorCooling+™ — эшикке орнотулган текчелери менен бирге бүтүндөй мейкиндикти текши муздатуу.<br>• Hygiene Fresh™ — көп баскычтуу аба чыпкалоо технологиясы, бактерияларды жана жагымсыз жыттарды жок кылып, абдан сонун тазалыкты камсыздайт.<br>• Multi Airflow — көп агымдуу муздатуу тутуму: температураны туруктуу кармап, азык-түлүктөрдү жакшы абалда сактайт.<br>• Жалпак эшиктүү кемчиликсиз дизайн — ар кандай интерьерге куп жарашып калган заманбап минимализм.<br>• Акылдуу инвертордук компрессор — ишенимдүү иштөө, энергияны үнөмдөө жана узак убакыт бою бышыктык."
   },
