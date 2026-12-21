@@ -1,3 +1,22 @@
 [
-  
+  {
+    "model": "GC-B401FAPM",
+    "title": "LG Objet GC-B401FAPM DoorCooling+ муздаткыч камерасы, 386 л",
+    "images": [
+      "https://www.lg.com/content/dam/channel/wcms/kz/aa-nov/kg/ref/gc-b401fapm/1.png",
+      "https://www.lg.com/content/dam/channel/wcms/kz/aa-nov/kg/ref/gc-b401fapm/2.png",
+      "https://www.lg.com/content/dam/channel/wcms/kz/aa-nov/kg/ref/gc-b401fapm/3.png"
+    ],
+    "description": "• Көрктүү дизайн, алмаштырылуучу панелдер<br>• Ар түрдүү түстөр: жалбыз түстүү, беж жана күмүш түстүү<br>• DoorCooling+™ технологиясы<br>• LinearCooling™ технологиясы<br>• Тез муздатуу функциясы"
+  },
+  {
+    "model": "GC-B404FAQM",
+    "title": "LG Objet GC-B404FAQM Metal Fresh тоңдургуч камерасы, 324 л",
+    "images": [
+      "https://www.lg.com/content/dam/channel/wcms/kz/aa-nov/kg/ref/gc-b404faqm/1.jpeg",
+      "https://www.lg.com/content/dam/channel/wcms/kz/aa-nov/kg/ref/gc-b404faqm/2.jpeg",
+      "https://www.lg.com/content/dam/channel/wcms/kz/aa-nov/kg/ref/gc-b404faqm/3.jpeg"
+    ],
+    "description": "• Көрктүү дизайн, алмаштырылуучу панелдер<br>• Ар түрдүү түстөр: жалбыз түстүү, беж жана күмүш түстүү<br>• Тез тоңдуруу функциясы<br>• Чоң көлөм<br>• Муз жасоо үчүн айланма лоток"
+  }
 ]
